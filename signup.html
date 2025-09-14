@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MedRad Sign Up</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      src="https://kit.fontawesome.com/c95c9f47d3.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kumbh+Sans&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar__container">
+        <a href="index.html" id="navbar__logo"
+          ><i class="fa-solid fa-briefcase-medical"></i>MedRad</a
+        >
+        <div class="navbar__toggle" id="mobile-menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+        <ul class="navbar__menu">
+          <li class="navbar__item">
+            <a href="index.html" class="navbar__links"> Home </a>
+          </li>
+          <li class="navbar__item">
+            <a href="tech.html" class="navbar__links"> Tech </a>
+          </li>
+          <li class="navbar__item">
+            <a href="product.html" class="navbar__links"> Products </a>
+          </li>
+          <li class="navbar__btn">
+            <a href="signup.html" class="button"> Sign Up </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="main">
+      <div class="main__container">
+        <div class="main__content">
+          <h1>Join MedRad Today</h1>
+          <h2>Start Your Health Journey</h2>
+          <p>Create your account and begin managing your health with our advanced AI-powered platform.</p>
+        </div>
+        <div class="main__img--container">
+          <img src="images/pic3.svg" alt="MedRad Sign Up" id="main__img" />
+        </div>
+      </div>
+    </div>
+
+    <div class="services">
+      <h1>Create Your Account</h1>
+      <div class="signup-container">
+        <div class="signup-form">
+          <h2><i class="fa-solid fa-user-plus"></i> Sign Up</h2>
+          
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" placeholder="Enter your first name" required />
+          </div>
+          
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" placeholder="Enter your last name" required />
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required />
+          </div>
+          
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Create a password" required />
+          </div>
+          
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Confirm your password" required />
+          </div>
+          
+          <div class="form-group">
+            <label for="userType">Account Type</label>
+            <select id="userType">
+              <option value="patient">Patient</option>
+              <option value="doctor">Medical Professional</option>
+              <option value="researcher">Researcher</option>
+            </select>
+          </div>
+          
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="terms" required />
+            <label for="terms">I agree to the <a href="#" style="color: #667eea;">Terms of Service</a> and <a href="#" style="color: #667eea;">Privacy Policy</a></label>
+          </div>
+          
+          <button class="btn-primary" onclick="signUp()">
+            <i class="fa-solid fa-user-check"></i> Create Account
+          </button>
+          
+          <div class="login-link">
+            <p>Already have an account? <a href="#" style="color: #667eea;">Sign In</a></p>
+          </div>
+        </div>
+        
+        <div class="signup-benefits">
+          <h3>Why Join MedRad?</h3>
+          <div class="benefit-list">
+            <div class="benefit-item">
+              <i class="fa-solid fa-shield-halved"></i>
+              <div>
+                <h4>Secure & Private</h4>
+                <p>HIPAA compliant data protection</p>
+              </div>
+            </div>
+            
+            <div class="benefit-item">
+              <i class="fa-solid fa-brain"></i>
+              <div>
+                <h4>AI-Powered Insights</h4>
+                <p>Advanced health analytics</p>
+              </div>
+            </div>
+            
+            <div class="benefit-item">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <div>
+                <h4>Mobile Access</h4>
+                <p>Access your health data anywhere</p>
+              </div>
+            </div>
+            
+            <div class="benefit-item">
+              <i class="fa-solid fa-user-doctor"></i>
+              <div>
+                <h4>Doctor Integration</h4>
+                <p>Connect with healthcare providers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__container">
+      <div class="footer__links">
+        <div class="footer__links--wrapper">
+          <div class="footer__link--items">
+            <h2>About Us</h2>
+            <a href="index.html">How It Works</a>
+            <a href="tech.html">Technology</a>
+            <a href="product.html">Products</a>
+            <a href="signup.html">Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="apps.js"></script>
+    <script src="signup.js"></script>
+  </body>
+</html>
